@@ -1,0 +1,21 @@
+# Dependencias del proyecto — Modelo Surrogate Informado por Física
+# Verificado en Python 3.10+ (Google Colab estándar y entornos locales)
+
+# ── Tarea 1: simulación FEM ──────────────────────────────────────────────────
+scikit-fem>=12.0.0
+scipy>=1.11.0
+
+# ── Tarea 2: entrenamiento PINN ──────────────────────────────────────────────
+torch>=2.0.0
+
+# ── Tarea 3: análisis de sensibilidad ────────────────────────────────────────
+SALib>=1.5.0
+
+# ── Comunes a las 3 tareas ────────────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+scikit-learn>=1.3.0
+
+# ── Notebook de demostración (E4) ─────────────────────────────────────────────
+ipywidgets>=8.0.0
