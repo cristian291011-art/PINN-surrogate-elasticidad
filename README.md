@@ -5,7 +5,7 @@ física (PINN) que predice los tensores de esfuerzo y deformación en el punto
 central de una probeta prismática bajo elasticidad lineal isótropa, entrenada
 con datos generados por simulación de elementos finitos (FEM).
 
-**Autor:** Cristian Jhonatan Córdova Espinoza · D+Imac Lab S.A.C.
+**Autor:** Cristian Jhonatan Córdova Espinoza
 
 ---
 
